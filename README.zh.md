@@ -1357,6 +1357,7 @@ dsh plugin --profile web add dshmarket
 - [HengryLiang/dsh-plugin-ai-drama](https://github.com/HengryLiang/dsh-plugin-ai-drama) — 面向 DeepSeek Harness 的 AI 短剧工作区：独立的「短剧模式」Agent 预设、33 个 Agent 工具与 19 个随包技能，覆盖立项、总纲、人物、剧本、分镜、视觉圣经与导出。
 - [henry1996-yl/dsh-reply-timer](https://github.com/henry1996-yl/dsh-reply-timer) — 在输入框下方显示回复计时：由宿主事件驱动的真实心跳与停滞检测，以及首字 / 工具 / 生成三段账本。计时只跟随当前会话，多标签页不会串台。
 - [henry1996-yl/dsh-weather-badge](https://github.com/henry1996-yl/dsh-weather-badge) — 侧栏账号旁常驻双表盘：衬线时钟盘加天气盘，账号下方一条天气横条；两枚表盘可在圆形/方形、六款表盘主题、五种字体、本机/网络时间之间切换，另有 weather 工具与完整预报面板（实况、24 小时图、7 天预报），预报源三级自动切换。
+- [henry1996-yl/dsh-work-notes](https://github.com/henry1996-yl/dsh-work-notes) — 按会话隔离的待办/备注插件：会话顶部面板与 work_notes 工具共用同一份清单，支持勾选、编辑、拖拽排序、复制待办到输入框，删除会话时自动清理对应待办。
 - [HERO476/dsh-sidecard-ask](https://github.com/HERO476/dsh-sidecard-ask) — 在 DSH Web 界面划词就地追问（浮出按钮，或 Alt+Q 快捷键）：答案由不继承父上下文的独立子代理流式产出到侧边卡片，承载面为原生右侧栏 / dsh-better-sidebar / 内置浮层，也可把问题改为落回主对话。
 - [HeShen-1/dsh-composer-enhance](https://github.com/HeShen-1/dsh-composer-enhance) — DSH Web 输入框提示词增强：✨ 按钮先判断歧义、再原地改写草稿；空草稿时以灰色 ghost 给出下一步建议，Tab 或点击填入草稿且不自动发送。
 - [heshuren371/dsh-music-player](https://github.com/heshuren371/dsh-music-player) — 本地音乐播放器：扫描目录中的音频与视频文件，在「音乐」标签页播放，支持交叉淡化、10 段均衡器与响度归一化，并可按歌手-歌名重命名回写标签、封面与文件名（原子替换）。
@@ -10405,6 +10406,7 @@ dsh plugin --profile web add dshmarket
 - [somnusovis/dsh-multi-workspace](https://github.com/somnusovis/dsh-multi-workspace) — 多工作区沙箱：自动赋予所有已注册工作区的文件写入权限——添加工作区后即可直接写入，无需配置或提权。
 - [SonettoGu14/dsh-tokeneconomizer#packages/prune](https://github.com/SonettoGu14/dsh-tokeneconomizer/tree/master/packages/prune) — 按历史证据隐藏跨会话都未使用的工具，每个会话开始时决定一次；压缩、技能与图片相关工具永不被隐藏，用一条命令即可恢复。默认关闭。属于 dsh-te 套件的三个组件之一，安装 dsh-te 即装齐三个。
 - [songer522/dsh-launcher](https://github.com/songer522/dsh-launcher) — DSH Web 服务的 macOS 菜单栏应用，以及它所读取的 Host 插件：插件把运行中服务的端口、PID 与带 token 的 URL 写入 ~/.config/dsh-launcher/runtime.json，并在停止时删除，因此即使服务器是从终端启动的，也能在状态栏完成启动、打开、重启与停止。
+- [songrui111/TokenDNA](https://github.com/songrui111/TokenDNA) — 默认以影子模式估算命令输出可节省的字符数，可选启用函数索引、数值摘要和智能体隔离的原文回取。
 - [songsenand/yingzao#dsh-cad-harness](https://github.com/songsenand/yingzao/tree/main/dsh-cad-harness) — dsh 的机械 CAD 插件：Agent 负责生成，插件负责闭环——验收前做配合、运动与可制造性检查，最终判断留给你。
 - [songzijiang/dsh-multi-subagent](https://github.com/songzijiang/dsh-multi-subagent) — 把本机已安装的 Antigravity CLI、OpenAI Codex CLI 与 Claude Code CLI 接成 DSH 可切换的外部 ACP 子代理，在输入框面板中设置开关、引擎、权限、模型、思考强度与调用倾向，并支持后台运行、只读进度查询和同会话续接；支持 Windows、macOS、Linux。注：注册了未接入 DSH 路由准入的 HTTP 路由。
 - [SongZijianlove/dsh-phone-drop](https://github.com/SongZijianlove/dsh-phone-drop) — 局域网手机直传：电脑屏幕上出一个二维码，手机扫开就能拍照或扫描，文件直接落进电脑文件夹，全程局域网直连，不经过隧道也不经过云端。文档模式在手机浏览器里本地做自适应二值化、去噪、裁边，把普通照片变成黑白扫描件。插件会在 DSH 侧边栏底部加一个「手机直传」入口，点开就是二维码页；另有 phone_drop 工具供助手调用，同一个 CLI 也能脱离 DSH 独立运行。
@@ -12638,7 +12640,9 @@ dsh plugin --profile web add dshmarket
 - [iridyne/replica](https://github.com/iridyne/replica) — 中文写作复核、带事实与范围保护的局部改稿，以及个人语气库。
 - [iStarryDust/dsh-skill-suite](https://github.com/iStarryDust/dsh-skill-suite) — Agent技能：在管理页里浏览、开关、编辑技能，也能让 Agent 自己写新技能。
 - [ITxuezhe/dsh-skill-pilot](https://github.com/ITxuezhe/dsh-skill-pilot) — 输入框旁的技能面板：把已安装的技能按中文分类列出，可按名字或用途搜索，并根据你正在写的草稿推荐最多三个相关技能。
+- [Iwen-source/deadline-debt-auditor](https://github.com/Iwen-source/deadline-debt-auditor) — 静态审查 Spring Cloud 与 axios 项目的超时和重试配置，生成带源码证据的预算报告与 Git 差异，并明确未解析项与分析边界。
 - [Iwen-source/dsh-agent-behavior-analyst](https://github.com/Iwen-source/dsh-agent-behavior-analyst) — 只读 DSH 技能插件，自动解析 DSH v4（zstd）、Claude Code、Codex、WorkBuddy、Antigravity 与通用 JSONL 会话日志，通过 20 条诊断规则与强制脱敏输出带日志锚点的提示词、流程与配置修正建议。
+- [Iwen-source/mock-reality-check](https://github.com/Iwen-source/mock-reality-check) — 检查 Python 与可识别的 TypeScript/JavaScript 测试写法中的 Mock 契约漂移和弱断言，提供源码证据并可按授权执行工作副本微变异。
 - [jaccen/Awesome-Gaussian-Skills](https://github.com/jaccen/Awesome-Gaussian-Skills) — 3D 高斯泼溅 / NeRF / 图形学科研技能包——18 个 AI 技能（论文精读、方法对比、实验设计、代码审查、训练调试、可视化、MCP 渲染器…）覆盖 1011 个方法的精选目录，并带一个 stdio MCP 服务供 Agent 驱动 3DGS 渲染。
 - [jack242-vf/dsh-screen-recorder](https://github.com/jack242-vf/dsh-screen-recorder) — 把屏幕录制交给 agent：插件注册运行时技能，用本机 ffmpeg 把整个屏幕、指定区域或某个窗口录成 MP4 存进当前工作区，左侧栏另有说明页。
 - [JackGuogit/dsh-oo-spec](https://github.com/JackGuogit/dsh-oo-spec) — 把面向对象四段流程（需求→领域→设计→实现）做成可执行工作流：一个 skill 按任务路由到九张判定卡；五个工具检索与读取规范、取原文锚点、生成 ≤5 题合规提问块、按闸门判据核对交付物的槽位/用例/重数/变化时间窗与设计↔代码类集合一致性（带行号证据）；输入框工具行按钮可直接翻开规范全文。闸门检查为文本启发式。
