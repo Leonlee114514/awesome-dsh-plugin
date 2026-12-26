@@ -2368,6 +2368,7 @@ dsh plugin --profile web add dshmarket
 - [omdsh-dev/web-components](https://github.com/omdsh-dev/web-components) — Web Components 支持。
 - [omnifj/dsh-project-shader](https://github.com/omnifj/dsh-project-shader) — 为工作区侧边栏中的每个项目及其下的会话着色：项目行带竖向色条和覆盖文件夹图标的渐变，会话行铺同色浅渐变；每个项目可选调色板颜色、自定义 hex、自动哈希配色或不着色，中英双语设置面板可调整渐变开关、浓度、范围、竖线宽度、文件夹图标着色与归档行着色。
 - [omnijk/dsh-todolist](https://github.com/omnijk/dsh-todolist) — 写下接下来的待办就可以撒手——模型一条条自动干完，一轮结束接着下一条。
+- [onblog/dsh-cobalt-motion](https://github.com/onblog/dsh-cobalt-motion) — 为 DeepSeek Harness Web UI 添加钴蓝极光、光环、工具调用涟漪、发送点火、完成余辉、撒花与彩色左侧栏；空闲时暂停持续动效，运行 10 秒后收束为静态画面。
 - [onblog/dsh-file-terminal](https://github.com/onblog/dsh-file-terminal) — 文件管理、内嵌编辑、内置终端与只读文件链接一体的 DeepSeek Harness 插件。
 - [OnesZhang/dsh-ongoing-sessions](https://github.com/OnesZhang/dsh-ongoing-sessions) — 在侧边栏「更多」与「工作区」之间加一个可折叠的「进行中会话」分区：需要我处理、正在运行、已完成未读以及近期活跃（最多五条）的会话集中显示，带状态点、工作区短标和相对时间，点击即可打开。
 - [onlyinliu/dsh-ambient-gallery](https://github.com/onlyinliu/dsh-ambient-gallery) — 挂在主面板背后的一面照片墙：大小不一、各自倾斜、彼此留白。自带二十张真实风景照，首次启动就挂上墙；每个画框最多二十张图轮播，最下面三个框可以放本地视频，一个快捷键让视频退回照片轮播。
