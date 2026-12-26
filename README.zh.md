@@ -6770,7 +6770,7 @@ dsh plugin --profile web add dshmarket
 - [Genesi599/dsh-plugins#branch](https://github.com/Genesi599/dsh-plugins/tree/main/plugins/branch) — 会话分支的四个斜杠命令：列出分支树、在已完成的轮次处 fork、把会话连同整个家族置顶、把子分支合并回父会话。
 - [GengDaPeng/dsh-agent-message](https://github.com/GengDaPeng/dsh-agent-message) — DeepSeek Harness 跨会话 Agent 通信：支持会话发现、离线投递、投递回执与发送方会话导航。
 - [gengwg/dsh-session-nav](https://github.com/gengwg/dsh-session-nav) — Alt+上/下 切换到上一个或下一个会话，Alt+Shift+上/下 切换到上一个或下一个工作区，按侧边栏顺序，输入消息时也可用。
-- [geyonder/dsh-superagent-fleet#package](https://github.com/geyonder/dsh-superagent-fleet/tree/main/package) — 受 DeepSeek 官方 Super Agent 启发，将 DSH 变成面向个人多项目的统一总控台（移动端友好）：跨仓库集中呈现待拍板与未读会话，一句话语义路由直达目标工作区（支持按任务分档选模型），任意对话按需 @其他项目或专家 Bot 借脑，并通过纯 Markdown .memory/ 与 Claude Code、Codex、Cursor 共用项目记忆。
+- [geyonder/dsh-superagent-fleet#package](https://github.com/geyonder/dsh-superagent-fleet/tree/main/package) — 给 DeepSeek Harness 装上个人助理、智能调度和跨工具记忆——一个入口管完你所有的 AI 工作（零依赖纯本地 · 支持 DSH 0.3.0）：4 层可遗忘纯 Markdown 个人记忆、0-Token 桌面提醒与可选 Webhook、只读跨项目委托、一句话路由选模型与手机单手控场。
 - [GhabiX/spine-plugin#dsh](https://github.com/GhabiX/spine-plugin/tree/main/packages/dsh) — DSH 子任务树上下文管理插件（@spinejit/dsh-spinejit）：提供 spine_open、spine_close、spine_next 与 spine_spawn 工具维护持久化 SpineTree，在保留当前活跃步骤与前序前缀不变的同时将已闭合子任务折叠为提交结论，并在 Web/Desktop 输入栏与 dsh-tui 状态行实时展示任务树。
 - [gifts1912/ai-chat-history-resume-session-handoff-claude-code-codex-cursor-warmpass#harness](https://github.com/gifts1912/ai-chat-history-resume-session-handoff-claude-code-codex-cursor-warmpass/tree/main/packages/harness) — AI 对话历史续聊与会话迁移 · WarmPass：列出 Claude Code、Codex、Cursor、VS Code、Antigravity 的历史会话、历史对话和聊天记录，选一个导入上下文、恢复会话接着做，会话接力、会话交接不用重讲，跨会话记忆摘要不超过 1500 Token，省Token，本机只读。
 - [GitHub-8179/dsh-session-delete](https://github.com/GitHub-8179/dsh-session-delete) — 从侧栏菜单永久删除 DSH 会话，并提供本地 OpenAI 与 Anthropic 兼容的 API 网关（密钥鉴权、局域网中继、双标签设置面板）。
@@ -9576,6 +9576,7 @@ dsh plugin --profile web add dshmarket
 - [KunWu1980/dsh-douyin-ob](https://github.com/KunWu1980/dsh-douyin-ob) — 抖音 → Obsidian：粘贴视频分享链接即下载视频、离线转写为带时间戳的中文笔记写入 Obsidian 库；粘贴博主主页加关键词可列出命中视频，勾选确认后收录为多条单条笔记或一篇合辑。搜索与收录都在侧边栏面板内完成。需要安装 Python 3.10+ 以及 playwright（驱动 Edge）、PyAV、sherpa-onnx 和 numpy，并把 SenseVoice 模型放到 %USERPROFILE%\.dsh\douyin-kb\models。
 - [kUROITORIII/dsh-computer-use](https://github.com/kUROITORIII/dsh-computer-use) — 让智能体直接操作真实 Windows 桌面：窗口控制、截图、点击与输入，带坐标时效拦截和按下前的身份核对；仅 Windows，不上报遥测。
 - [Kyle9257/chat-notepad](https://github.com/Kyle9257/chat-notepad) — 给每个对话一个始终置顶的 Windows 桌面记事本：chat_notepad 工具与 chat-notepad 技能让目标、四级待办和进度与 agent 双向同步；窗口来自仓库的 Python/Qt 便携包，需要先安装。
+- [KylinMountain/tradingagents-dsh](https://github.com/KylinMountain/tradingagents-dsh) — TradingAgents-AShare 维护者按 DSH 适配和改造的 A 股研究工作台：带出处的多智能体个股研究、带指数和涨跌家数图表的大盘页、板块热力图、筹码分布估算、自选股和今日资讯。
 - [L1daye/dsh-m3e-mcp](https://github.com/L1daye/dsh-m3e-mcp) — 把官方 @m3e/mcp 编目服务器桥进 DeepSeek Harness：六个编目工具，以及一个关掉时把工具和子进程一起收掉的两档开关。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [l2685209197/dsh-pdf-translate](https://github.com/l2685209197/dsh-pdf-translate) — 用 DeepSeek 或兼容 API 翻译文本型 PDF，保留版式、字体、图片与链接，输出可编辑 PDF。
 - [laa1991/dsh-health](https://github.com/laa1991/dsh-health) — 把声明式的健康读数（来源、判据、结论）合成为一个只读的总判定；读不到的来源报 `unknown`，绝不报成健康。
@@ -12575,6 +12576,7 @@ dsh plugin --profile web add dshmarket
 - [FeatherHunter/dsh-chinese-skill-patch](https://github.com/FeatherHunter/dsh-chinese-skill-patch) — 中文技能名零改造直用：输入 /私 自动补全 私家大厨。为 DSH 打上技能发现、斜杠手势与 skill 工具补丁，Unicode 技能名（私家大厨/卡路里/作息管家…）补全、直达、加载全可用；不改 SKILL.md、零配置；运行时改动随卸载恢复，但写进 DSH 三个依赖包磁盘文件里的正则补丁会保留到下次 DSH 升级覆盖为止。
 - [FeatherHunter/dsh-mattpocock-skills-deck](https://github.com/FeatherHunter/dsh-mattpocock-skills-deck) — 🌹安装即自带mattpocock/skills v1.3.1的27个工程与效率技能，无需手动装技能。400亿token打造本插件，在原始技能之上提供10倍的开发效率，也能帮助新手更快上手该技能套件。全力支持GitHub issue；Markdown为预览版；GitLab暂不支持。感谢您的使用和支持💗
 - [fenshal/dsh-skillbox](https://github.com/fenshal/dsh-skillbox) — 把机器上散落的技能收进一页：列出 DSH、WorkBuddy、Claude Code、Codex、豆包的已装技能，可一键导入为 DSH 技能；发现页支持 GitHub 与 ClawHub 目录（按真实下载量排序）。专家可按会话挂载，回复上方显示署名。
+- [Fernweh2026/soup-manifest](https://github.com/Fernweh2026/soup-manifest) — 海龟汤式逆向工程创意写作技能：通过五层 DFS 打包追问、跨会话接力账本与按需派生视图，把只言片语还原为来源可溯源的情景图谱（纯手动触发）。
 - [ffseika0304/code-ownership-audit](https://github.com/ffseika0304/code-ownership-audit) — 判定 Python 代码是原创还是演绎作品：给出与上游最长相同表达片段、逐条豁免依据和风险清单。纯标准库 `ast` 分析——离线运行，不调用模型。
 - [Finderchangchang/brewreel#deepseek-harness](https://github.com/Finderchangchang/brewreel/tree/main/integrations/deepseek-harness) — 从分镜 JSON 生成 1080×1920 竖版宣传片，含 7 个工具（doctor、setup、catalog、guide、validate、render、verify），用 Remotion 本地渲染。
 - [fishzjp/qa-skills](https://github.com/fishzjp/qa-skills) — 软件测试全流程技能包：10 个技能覆盖需求分析、测试策略、用例编写与审查、E2E（Playwright）与 API 自动化、探索式测试、回归范围与 Bug 分析，共享知识库提供格式规范、风险模型与 Schema 校验脚本。
@@ -13147,6 +13149,7 @@ dsh plugin --profile web add dshmarket
 - [ashuai365/dsh-plugin-boss-radar](https://github.com/ashuai365/dsh-plugin-boss-radar) — 用本机 Chrome 采集 BOSS 直聘上你关注的岗位，按业务方向归类，并标出每个岗位的首次发现时间与招聘者活跃度。
 - [Asif2BD/JARVIS-Mission-Control-DeepSeek#dsh-plugin-mission-control](https://github.com/Asif2BD/JARVIS-Mission-Control-DeepSeek/tree/main/integrations/deepseek-harness/dsh-plugin-mission-control) — 把 DeepSeek Harness 的会话、消息、工具活动与每轮结果实时推送到 JARVIS Mission Control 看板，附任务状态与人工复核。
 - [Asuta/dsh-cdx-plus#suite](https://github.com/Asuta/dsh-cdx-plus/tree/main/packages/suite) — 把 Codex 的交互方式搬进 DSH：选中引用、侧边对话、Git 工作树环境、代码审查、会话整理等 18 项增强，可独立启停，一次装齐。
+- [asyuzual/Symposion](https://github.com/asyuzual/Symposion) — 在 DeepSeek Harness 里用会饮（Symposion）邀请 Codex、Claude Code 和 Google Antigravity 各自回答同一个问题，把讨论存成 Markdown。
 - [automagik-si/automagik#bots-dsh](https://github.com/automagik-si/automagik/tree/dev/apps/bots-dsh) — 一支长期存在的 Bot 团队，每个 Bot 都是一个 DSH 会话，有自己的名字、指令、模型和权限预设：Bot 之间可以互发消息，也能在群聊里用 @ 提及交流；以 Markdown 分别为每个 Bot、每个群聊和整个团队保存记忆；每个 Bot 在本机已安装的 Chrome、Edge、Chromium 或 Brave 中操控自己的浏览器配置文件，发帖、上传、下载或删除前会先征求你的同意。团队首次打开时会创建第一个主 Bot，名为 Omni。基于 DS Bot（Fei2411/DS-Bot）开发。
 - [aw085680-max/dsh-plugin-local-workstudio](https://github.com/aw085680-max/dsh-plugin-local-workstudio) — 同机工作室支持在群聊里给本地 Bot 派单、接力和交付文件，Windows 用户还可置顶任务窗口。
 - [AXTUT/dsh-completion-check](https://github.com/AXTUT/dsh-completion-check) — 结束检查默认关闭，按会话开启后在收尾时复核任务证据，若仍有明确可做的步骤，可提示原智能体在本轮继续一次。
